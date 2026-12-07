@@ -3,7 +3,7 @@ title: About
 layout: page
 image: /assets/portrait.png
 ---
-I'm a software engineer in Seattle. I work at [Ai2](https://allenai.org) on [Skylight](https://skylight.global), mostly on Shippy and agents.
+I'm a lead software engineer in Seattle. I work at [Ai2](https://allenai.org) on [Skylight](https://skylight.global), mostly on Shippy and agents.
 
 The part I care most about right now is agent infrastructure, especially evals: knowing whether an agent is actually getting better.
 

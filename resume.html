@@ -30,7 +30,7 @@ permalink: /resume/
         <h3>{{ job.title }}</h3>
         <span class="meta">{{ job.start }} – {{ job.end }}</span>
       </div>
-      <p class="org">{% if job.url %}<a href="{{ job.url }}">{{ job.org }}</a>{% else %}{{ job.org }}{% endif %}</p>
+      <p class="org">{% if job.url %}<a href="{{ job.url }}">{{ job.org }}</a>{% else %}{{ job.org }}{% endif %}{% if job.progression %}<span class="progression"> · {{ job.progression }}</span>{% endif %}</p>
       <ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
     </div>
     {% endfor %}

@@ -9,24 +9,25 @@ linkedin: linkedin.com/in/mikerjacobi
 github: github.com/mikerjacobi
 
 summary: >-
-  Software engineer with over ten years of backend, ML engineering, and
-  engineering leadership experience. At Ai2 I build production agents, the
-  platform they run on, and the eval system that measures whether they are
-  getting better.
+  Engineer with 13+ years across backend, ML, and engineering leadership. At
+  Ai2 I lead our agent work: production agents, the platform they run on, and
+  the eval system that measures whether they are getting better.
 
 experience:
-  - title: Software Engineer
+  - title: Lead Software Engineer
     org: Ai2
     url: https://allenai.org
     start: Apr 2024
     end: Present
     bullets:
-      - Wrote Shippy, the agent inside Skylight that answers analysts' maritime questions from Skylight's data with sources, along with most of its changes since (<a href="https://allenai.org/blog/shippy-deep-dive">how we built it</a>)
-      - Lead product direction for Mothership, Ai2's platform that gives each user their own agent in a sandbox; built its billing and spend caps, agent-turn telemetry, and in-platform eval runner. It runs Shippy and agents for other Ai2 teams
-      - Built Skylight's agent evals, from its first LLM-judged eval to a system where product and domain experts turn real conversations into tasks with weighted criteria; the framework has since been adopted by other agent projects at Ai2
-      - Wrote the vision for an Ai2 agent platform and partner program; now piloting agents with outside organizations and presenting the work in talks, including at an ECCV workshop and NASA's Responsible AI Hackweek
-      - Made Skylight's real-time vessel movement classification faster and more reliable by splitting CPU postprocessing from GPU model serving so each scales independently
-      - Led Skylight's move onto its own typed public GraphQL API, automated Tip and Cue satellite tasking, and designed Firebase-based auth now shared by three Ai2 products
+      - Wrote Shippy and most of its changes since; it answers analysts' maritime questions inside Skylight from Skylight's data, with sources (<a href="https://allenai.org/blog/shippy-deep-dive">how we built it</a>)
+      - Led product direction for Mothership, Ai2's platform that runs each user's agent in its own sandbox; it hosts Shippy and agents for other Ai2 teams
+      - Built Mothership's billing and spend caps, agent-turn telemetry, and in-platform eval runner
+      - Built Skylight's agent evals, from its first LLM-judged eval to a system where domain experts turn real conversations into weighted-criteria tasks; other Ai2 agent projects have since adopted it
+      - Wrote the vision for an Ai2 agent platform and partner program, now piloting agents with outside organizations
+      - Presented the agent work in talks, including at an ECCV workshop and NASA's Responsible AI Hackweek
+      - Made Skylight's real-time vessel movement classification faster and more reliable by splitting CPU postprocessing from GPU model serving
+      - Led Skylight's move to its own typed public GraphQL API, automated Tip and Cue satellite tasking, and designed auth now shared by three Ai2 products
 
   - title: Machine Learning Engineer
     org: Charmed
@@ -35,7 +36,7 @@ experience:
     bullets:
       - Developed a text-to-3D generative AI system in PyTorch and CUDA, deployed with Docker on SageMaker
       - Improved model accuracy by visualizing training artifacts, refining loss calculations, and tuning hyperparameters
-      - Built a 3D object search platform with Elasticsearch and spaCy, achieving high precision
+      - Built a 3D object search platform with Elasticsearch and spaCy embeddings, tuning candidate generation and reranking against NDCG (<a href="https://mike.jacobi.fm/2023/11/30/3d_model_search.html">write-up</a>)
       - Implemented inference support APIs with AWS SAM, Lambda, S3, and DynamoDB
 
   - title: Senior Engineering Manager
@@ -47,11 +48,10 @@ experience:
       - Led the architecture and integration of JPMorgan Wallet, coordinating technical discussions across organizations
       - Owned production operations, wrote incident response guidelines, communicated with internal and external stakeholders, and ran postmortems
       - Partnered with Product, Finance, Legal, and Compliance to turn business requirements into technical designs
-      - Joined B2B sales calls and guided post-contract implementations
-      - Represented engineering to leadership through executive one-on-ones and weekly status reports
 
   - title: Principal Software Engineer
     org: Linden Lab
+    progression: Promoted from Software Engineer to Senior Software Engineer to Principal
     start: Jun 2013
     end: May 2022
     bullets:
@@ -77,7 +77,7 @@ education:
     degree: BS, Computer Science
     years: 2007 – 2011
 
-skills: [Python, TypeScript, Go, GraphQL, LLM agents and evals, Claude Code, Kubernetes, Docker, Firebase, PyTorch, MySQL, AWS]
+skills: [LLM agents and evals, Python, TypeScript, Go, GraphQL, Kubernetes, Docker, PyTorch, AWS]
 
 
 # Side projects. Removed from the resume in Dec 2026;
