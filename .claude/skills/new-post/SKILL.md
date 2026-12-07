@@ -1,6 +1,6 @@
 ---
 name: new-post
-description: Write and publish a new post on mike.jacobi.fm, or add a link to a post hosted elsewhere (Google Doc, Medium, etc.). Use when Mike wants to write up a project, publish notes, or list an external article on the site.
+description: Write and publish a new post on mike.jacobi.fm. Use when Mike wants to write up a project or publish notes on the site.
 ---
 
 # New post
@@ -30,23 +30,10 @@ description: One sentence for the home page list and link previews.
 
 - The layout defaults to `post`; don't set it.
 - The opening paragraph should stand on its own, because it's the excerpt if `description` is missing.
-- Images go in `assets/<slug>/` and are referenced as `/assets/<slug>/name.jpg`, with real `alt` text. Resize large photos first (`sips -Z 1600 file.jpg`).
+- Images go in `assets/<slug>/` and are referenced as `/assets/<slug>/name.jpg`, with real `alt` text. Keep each under ~250 KB: resize to at most 1600px (`sips -Z 1600 file`), then compress screenshots with `pngquant --quality 70-92 --ext .png --force file.png` and photos with `ffmpeg -i in.jpg -q:v 4 out.jpg`.
 - Code blocks use fenced Markdown with a language tag.
-- Video: `<iframe src="https://www.youtube.com/embed/ID" allowfullscreen></iframe>`. The CSS sizes it.
-
-### External post (hosted elsewhere)
-
-```yaml
----
-title: Title of the Article
-layout: external
-external_url: https://...
-description: One sentence about it.
-sitemap: false
----
-```
-
-No body. The home page links straight to `external_url` and shows a small ↗.
+- Short clips: an MP4 in `<video src="..." autoplay loop muted playsinline aria-label="..."></video>`, never a GIF (`ffmpeg -i in.gif -c:v libx264 -crf 28 -pix_fmt yuv420p -movflags +faststart -an out.mp4`). A site-wide script lets readers click to pause and stops autoplay for reduced-motion users.
+- YouTube: `<iframe src="https://www.youtube.com/embed/ID" allowfullscreen></iframe>`. The CSS sizes it.
 
 ## 3. Review
 

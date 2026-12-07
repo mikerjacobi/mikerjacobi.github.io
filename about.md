@@ -1,6 +1,8 @@
 ---
 title: About
 layout: page
+description: About Mike Jacobi, a lead software engineer in Seattle working on agents and evals at Ai2.
+portrait: /assets/portrait.png
 image: /assets/portrait.png
 ---
 I'm a lead software engineer in Seattle. I work at [Ai2](https://allenai.org) on [Skylight](https://skylight.global), mostly on Shippy and agents.

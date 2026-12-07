@@ -20,7 +20,8 @@ The resume has one source of truth: `_data/resume.yml`. `/resume/` renders it, a
 When the current job or title changes, also update:
 - the opener in `index.html`
 - the first paragraph of `about.md`
-- `description` in `_config.yml`, if it mentions the role
+- `tagline` and `description` in `_config.yml`, and the `description` in `about.md` and `resume.html` front matter, if they mention the role
+- `assets/social-card.png`, the link-preview image, which shows the tagline (regenerate with `scripts/build-icons.sh`)
 
 ## 3. Regenerate the PDF
 

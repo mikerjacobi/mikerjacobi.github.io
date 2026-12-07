@@ -1,5 +1,6 @@
 title: Mike Jacobi
-description: Software engineer in Seattle. Notes on things I build.
+tagline: Lead software engineer in Seattle
+description: Lead software engineer in Seattle, building agent infrastructure at Ai2. Notes on things I build.
 url: https://mike.jacobi.fm
 lang: en_US
 timezone: America/Los_Angeles
@@ -27,14 +28,13 @@ kramdown:
 
 plugins:
   - jekyll-seo-tag
-  - jekyll-feed
   - jekyll-sitemap
 
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "" }
-    values: { layout: default }
+    values: { layout: default, image: /assets/social-card.png }
 
 exclude:
   - README.md

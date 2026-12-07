@@ -4,17 +4,17 @@ title: LED Light Project
 
 A description of an LED strip controlled by a Python web server running on a Raspberry Pi.
 
-I had a conversation with a coworker about the great electronics tutorials at [adafruit.com](adafruit.com). These tutorials walk you through how to build a circuit on a breadboard and use a Raspberry Pi and a Python library to send digital output to the circuit. I had already picked up a Raspberry Pi Zero and found an LED light strip on Adafruit. The strip has 30 pixels, individually addressable, so each one can be programmed to emit its own RGB value. I got excited to build out the circuit and a small Python server running on the Pi to control the light strip.
+I had a conversation with a coworker about the great electronics tutorials at [adafruit.com](https://www.adafruit.com). These tutorials walk you through how to build a circuit on a breadboard and use a Raspberry Pi and a Python library to send digital output to the circuit. I had already picked up a Raspberry Pi Zero and found an LED light strip on Adafruit. The strip has 30 pixels, individually addressable, so each one can be programmed to emit its own RGB value. I got excited to build out the circuit and a small Python server running on the Pi to control the light strip.
 
 Here's some shots of the final product:
 
 <center>
 <img src="/assets/led_lights/circuit_schematic.jpg" alt="circuit schematic" width="150"/>
 <img src="/assets/led_lights/breadboard.jpg" alt="breadboard" width="150"/>
-<img src="/assets/led_lights/wild.jpg" alt="" width="150"/>
-<img src="/assets/led_lights/indigo.jpg" alt="" width="150"/>
-<img src="/assets/led_lights/roygbiv.jpg" alt="" width="150"/>
-<img src="/assets/led_lights/bluegreen.jpg" alt="" width="150"/>
+<img src="/assets/led_lights/wild.jpg" alt="LED strip on a wall, each pixel a different color: red, blue, purple, cyan, green" width="150"/>
+<img src="/assets/led_lights/indigo.jpg" alt="LED strip glowing in alternating blue and purple" width="150"/>
+<img src="/assets/led_lights/roygbiv.jpg" alt="LED strip in mixed colors: yellow-green, purple, red, blue and green" width="150"/>
+<img src="/assets/led_lights/bluegreen.jpg" alt="LED strip in alternating blue and yellow-green, its wires running down behind a router" width="150"/>
 </center>
 
 
