@@ -21,10 +21,11 @@ experience:
     end: Present
     bullets:
       - Wrote Shippy, the agent inside Skylight that answers maritime questions with sourced data and links that move the map, and most of its changes since (<a href="https://allenai.org/blog/shippy-deep-dive">how we built it</a>)
-      - Lead product direction for Mothership, Ai2's platform that gives each user their own agent in a sandbox; built its billing and spend caps, agent-turn telemetry, and in-platform eval runner. It runs Shippy and agents for other Ai2 teams, including Asta
-      - Built Skylight's agent evals, from its first LLM-judged eval to a system where product and domain experts turn real conversations into tasks with weighted criteria; the Harbor-based framework is now shared across Ai2's agents
-      - Wrote the vision for an Ai2 agent platform and partner program, now piloting agents with outside organizations. Led hiring for a senior engineer and own a contractor engagement building the partner web app
-      - Led Skylight's move onto its own typed public GraphQL API, automated Tip and Cue satellite tasking, migrated Atlantes model serving from Ray to a Kubernetes sidecar with no downtime, and designed Firebase-based auth now shared by three Ai2 products
+      - Lead product direction for Mothership, Ai2's platform that gives each user their own agent in a sandbox; built its billing and spend caps, agent-turn telemetry, and in-platform eval runner. It runs Shippy and agents for other Ai2 teams
+      - Built Skylight's agent evals, from its first LLM-judged eval to a system where product and domain experts turn real conversations into tasks with weighted criteria; the framework, built on <a href="https://harborframework.com">Harbor</a>, is now shared across Ai2's agents
+      - Wrote the vision for an Ai2 agent platform and partner program, now piloting agents with outside organizations
+      - Made Skylight's real-time vessel movement classification faster and more reliable, splitting CPU postprocessing into its own independently scaled service and moving GPU model serving from Ray to a Kubernetes sidecar with no downtime
+      - Led Skylight's move onto its own typed public GraphQL API, automated Tip and Cue satellite tasking, and designed Firebase-based auth now shared by three Ai2 products
 
   - title: Machine Learning Engineer
     org: Charmed

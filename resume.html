@@ -11,9 +11,10 @@ permalink: /resume/
   <p class="resume-contact">
     <span>{{ r.location }}</span>
     <span><a href="mailto:{{ r.email }}">{{ r.email }}</a></span>
-    <span><a href="https://{{ r.website }}">{{ r.website }}</a></span>
-    <span><a href="https://{{ r.linkedin }}">{{ r.linkedin }}</a></span>
-    <span><a href="https://{{ r.github }}">{{ r.github }}</a></span>
+    {%- comment %} On screen, short labels keep this to one line; the PDF needs full addresses. {% endcomment %}
+    <span class="print-only"><a href="https://{{ r.website }}">{{ r.website }}</a></span>
+    <span><a href="https://{{ r.linkedin }}"><span class="screen-only">LinkedIn</span><span class="print-only">{{ r.linkedin }}</span></a></span>
+    <span><a href="https://{{ r.github }}"><span class="screen-only">GitHub</span><span class="print-only">{{ r.github }}</span></a></span>
   </p>
 
   <section>

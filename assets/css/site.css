@@ -253,6 +253,8 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 
 /* Print: the resume PDF is generated from /resume/ with these rules. */
 
+.print-only { display: none; }
+
 @page { size: Letter; margin: 0.5in 0.65in; }
 
 @media print {
@@ -260,7 +262,8 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
   body { font-size: 10.5pt; line-height: 1.4; }
   .role li { margin-bottom: 1.5pt; }
   .talks li { margin-bottom: 2pt; }
-  .site-header, .site-footer, .no-print { display: none !important; }
+  .site-header, .site-footer, .no-print, .screen-only { display: none !important; }
+  .print-only { display: inline; }
   .wrap { max-width: none; padding: 0; }
   a { text-decoration: none; }
   .role li a { text-decoration: underline; text-decoration-thickness: 0.5pt; }
