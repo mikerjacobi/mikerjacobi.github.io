@@ -20,10 +20,10 @@ google_analytics: G-GRPRD4R0DC
 permalink: /:year/:month/:day/:title:output_ext
 
 markdown: kramdown
+highlighter: rouge
 kramdown:
   input: GFM
-  syntax_highlighter_opts:
-    disable: true
+  syntax_highlighter: rouge
 
 plugins:
   - jekyll-seo-tag

@@ -10,17 +10,16 @@ The first design ran a Go application on an EC2 instance and stored entries in a
 
 Journal entries begin as text messages. I like this because I can text from my phone when I'm on the go, or use iMessage from my laptop if I'm at home. The recipient is a number I configured in Twilio. Twilio has a generous free tier that lets you configure a webhook to forward the text message along to a server. 
 
-The server, in this case, is a Lambda function running a small Go application. It has a handler that listens for these Twilio webhooks and validates that the message contains a text message body. Then it connects to DynamoDB and inserts the message. The table itself is dead simple, just a primary key, the entry, and a timestamp. DynamoDB is nice for a few reasons 
-It's pay per use, so cheap in this case
-It is always on, so there's no cold start, like there is with serverless RDS
-It has a nice query interface
+The server, in this case, is a Lambda function running a small Go application. It has a handler that listens for these Twilio webhooks and validates that the message contains a text message body. Then it connects to DynamoDB and inserts the message. The table itself is dead simple, just a primary key, the entry, and a timestamp. DynamoDB is nice for a few reasons
 
-The query interface is what makes this new version much more functional than the original one. Originally, reading the journal meant querying MySQL. Now I can use the DynamoDB interface. Each journal entry has a timestamp so I can search for entries with date ranges. I can also issue 'entry contains <term>' queries. For example, I can search "entry contains 'rocket league'" to see all the times I played rocket league over the past two years. It's pretty satisfying to query by a friend's name to see the times I mentioned them. Another benefit is that I can edit entries using the query interface.
+- It's pay per use, so cheap in this case
+- It is always on, so there's no cold start, like there is with serverless RDS
+- It has a nice query interface
+
+The query interface is what makes this new version much more functional than the original one. Originally, reading the journal meant querying MySQL. Now I can use the DynamoDB interface. Each journal entry has a timestamp so I can search for entries with date ranges. I can also issue `entry contains <term>` queries. For example, I can search "entry contains 'rocket league'" to see all the times I played rocket league over the past two years. It's pretty satisfying to query by a friend's name to see the times I mentioned them. Another benefit is that I can edit entries using the query interface.
 
 
-<center>
-<img src="https://i.gyazo.com/0a9a9b6f8adce9d958357edbeeee13ea.gif" alt="query" width="100%" height="300px" />
-</center>
+<video src="/assets/journal_app/query.mp4" autoplay loop muted playsinline aria-label="Searching journal entries in the DynamoDB console with an &quot;entry contains&quot; filter"></video>
 
 
 The infrastructure surrounding this project is nice too. I have a dev version of the whole app running on my sandbox. It uses docker swarm to spin up a local DynamoDB instance and runs the Go application in a container. I built a small test suite that exercises the local app containers to make sure application logic is alright. Additionally, I have the database and Lambdas defined in a serverless.yaml configuration file, which generates CloudFormation templates. I'm using a Makefile to record the serverless commands to deploy the database and the functions, so deploying changes to this app is as simple as running "make deploydynamo" and "make deploylamdas". 

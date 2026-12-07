@@ -22,7 +22,7 @@ I followed [these instructions](https://learn.adafruit.com/neopixels-on-raspberr
 
 There's a [Python neopixel library](https://circuitpython.readthedocs.io/projects/neopixel/en/latest/) that does the hard work. It lets you initialize a light strip and then index into the LEDs to set a color.
 
-```
+```python
 strip = Adafruit_NeoPixel(LED_COUNT, LED_PIN, LED_FREQ_HZ, LED_DMA, LED_INVERT, LED_BRIGHTNESS, LED_CHANNEL, LED_STRIP)
 strip.begin()
 strip.setPixelColor(pixelIndex, rgbValue)

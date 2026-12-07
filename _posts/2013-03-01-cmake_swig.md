@@ -12,7 +12,7 @@ From {root}, I run cmake -C build and then make -C build to compile.
 
 The rest of this post describes my CMakeLists.txt file such that it will compile my API into a shared object and tell SWIG to generate a Python wrapper. Lines preceded by # are comments describing the following line. Here is CMakeLists.txt:
 
-```
+```cmake
 cmake minimum required(VERSION 2.8)
 project (mongoAPI)
 

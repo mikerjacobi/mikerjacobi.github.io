@@ -23,7 +23,7 @@ experience:
     bullets:
       - Wrote Shippy, the agent inside Skylight that answers analysts' maritime questions from Skylight's data with sources, along with most of its changes since (<a href="https://allenai.org/blog/shippy-deep-dive">how we built it</a>)
       - Lead product direction for Mothership, Ai2's platform that gives each user their own agent in a sandbox; built its billing and spend caps, agent-turn telemetry, and in-platform eval runner. It runs Shippy and agents for other Ai2 teams
-      - Built Skylight's agent evals, from its first LLM-judged eval to a system where product and domain experts turn real conversations into tasks with weighted criteria; the framework, built on <a href="https://harborframework.com">Harbor</a>, has since been adopted by other agent projects at Ai2
+      - Built Skylight's agent evals, from its first LLM-judged eval to a system where product and domain experts turn real conversations into tasks with weighted criteria; the framework has since been adopted by other agent projects at Ai2
       - Wrote the vision for an Ai2 agent platform and partner program; now piloting agents with outside organizations and presenting the work in talks, including at an ECCV workshop and NASA's Responsible AI Hackweek
       - Made Skylight's real-time vessel movement classification faster and more reliable by splitting CPU postprocessing from GPU model serving so each scales independently
       - Led Skylight's move onto its own typed public GraphQL API, automated Tip and Cue satellite tasking, and designed Firebase-based auth now shared by three Ai2 products
