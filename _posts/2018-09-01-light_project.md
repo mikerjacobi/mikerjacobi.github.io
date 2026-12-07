@@ -1,5 +1,4 @@
 ---
-layout: post
 title: LED Light Project
 ---
 

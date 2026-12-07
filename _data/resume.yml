@@ -1,0 +1,93 @@
+# Source of truth for /resume/ and resume.pdf.
+# After editing, regenerate the PDF with scripts/build-resume-pdf.sh.
+
+name: Mike Jacobi
+location: Seattle, WA
+email: mikerjacobi@gmail.com
+website: mike.jacobi.fm
+linkedin: linkedin.com/in/mikerjacobi
+github: github.com/mikerjacobi
+
+summary: >-
+  Software engineer with over ten years of backend, machine learning, and
+  engineering leadership experience. At Ai2 I build production agents, the
+  platform they run on, and the evals that show whether they are getting better.
+
+experience:
+  - title: Software Engineer
+    org: Ai2
+    url: https://allenai.org
+    start: Apr 2024
+    end: Present
+    bullets:
+      - Wrote Shippy, the agent inside Skylight that answers maritime questions with sourced data and links that move the map, and most of its changes since (<a href="https://allenai.org/blog/shippy-deep-dive">how we built it</a>)
+      - Lead product direction for Mothership, Ai2's platform that gives each user their own agent in a sandbox; built its billing and spend caps, agent-turn telemetry, and in-platform eval runner. It runs Shippy and agents for other Ai2 teams, including Asta
+      - Built Skylight's agent evals, from its first LLM-judged eval to a system where product and domain experts turn real conversations into tasks with weighted criteria; the Harbor-based framework is now shared across Ai2's agents
+      - Wrote the vision for an Ai2 agent platform and partner program, now piloting agents with outside organizations. Led hiring for a senior engineer and own a contractor engagement building the partner web app
+      - Led Skylight's move onto its own typed public GraphQL API, automated Tip and Cue satellite tasking, migrated Atlantes model serving from Ray to a Kubernetes sidecar with no downtime, and designed Firebase-based auth now shared by three Ai2 products
+
+  - title: Machine Learning Engineer
+    org: Charmed
+    start: Aug 2023
+    end: Mar 2024
+    bullets:
+      - Developed a text-to-3D generative AI system in PyTorch and CUDA, deployed with Docker on SageMaker
+      - Improved model accuracy by visualizing training artifacts, refining loss calculations, and tuning hyperparameters
+      - Built a 3D object search platform with Elasticsearch and spaCy, achieving high precision
+      - Implemented inference support APIs with AWS SAM, Lambda, S3, and DynamoDB
+
+  - title: Senior Engineering Manager
+    org: Linden Lab
+    start: May 2022
+    end: Aug 2023
+    bullets:
+      - Led a backend team of eight engineers, owning planning, prioritization, hiring, and career and technical development through regular one-on-ones
+      - Led the architecture and integration of JPMorgan Wallet, coordinating technical discussions across organizations
+      - Owned production operations, wrote incident response guidelines, communicated with internal and external stakeholders, and ran postmortems
+      - Partnered with Product, Finance, Legal, and Compliance to turn business requirements into technical designs
+      - Joined B2B sales calls and guided post-contract implementations
+      - Represented engineering to leadership through executive one-on-ones and weekly status reports
+
+  - title: Principal Software Engineer
+    org: Linden Lab
+    start: Jun 2013
+    end: May 2022
+    bullets:
+      - Architected a mission-critical fintech system processing millions of credit card transactions and tens of millions of virtual transactions a year
+      - Added multi-tenancy to the backend with OAuth2 role-based access control, improving security and scalability
+      - Built core microservices for accounts, financial transactions, and compliance in Go, Python, MySQL, and Redis
+      - Created a fuzzy PII matching system on Elasticsearch for OFAC screening and duplicate account detection
+      - Implemented a generic throttling middleware in Go and Redis
+      - Operated production with Datadog and responded to incidents through PagerDuty
+
+  - title: Post-Master's Student
+    org: Los Alamos National Laboratory
+    start: "2010"
+    end: "2013"
+    bullets:
+      - Implemented a "smart" filesystem search using FUSE and MongoDB
+
+education:
+  - school: University of New Mexico
+    degree: MS, Computer Science
+    years: 2011 – 2012
+  - school: University of Montana
+    degree: BS, Computer Science
+    years: 2007 – 2011
+
+skills: [Python, TypeScript, Go, GraphQL, LLM agents and evals, Claude Code, Kubernetes, Docker, Firebase, PyTorch, MySQL, AWS]
+
+
+# Side projects. Removed from the resume in Dec 2026;
+# uncomment to bring them back.
+# projects:
+#   - name: Blastro
+#     year: "2023"
+#     bullets:
+#       - A top-down 2D space shooter built in Godot
+#       - Game assets generated with Stable Diffusion via Hugging Face Diffusers
+#       - Enemy movement trained with reinforcement learning
+#   - name: Sockhop
+#     year: "2022"
+#     bullets:
+#       - A browser video chat app (React, Node, TypeScript) where participants move around a 2D space and play games together

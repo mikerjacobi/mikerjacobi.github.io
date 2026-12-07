@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Educational FPS Project
 ---
 This project is a first person shooter game with an educational twist. 

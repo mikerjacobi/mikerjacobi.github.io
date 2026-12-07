@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Prototype built on AWS S3, Lambda, API Gateway, RDS
 ---
 

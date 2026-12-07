@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Neural Network Class Project
 ---
 This is the final project I did for a Neural Networks class.

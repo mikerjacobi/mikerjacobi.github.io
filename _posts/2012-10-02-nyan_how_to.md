@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Nyan Cat Hack - How To
 ---
 

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: The Story of the Nyan Cat hack
 ---
 

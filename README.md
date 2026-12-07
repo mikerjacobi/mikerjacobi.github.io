@@ -1,11 +1,13 @@
+# mike.jacobi.fm
 
-### post
+Source for [mike.jacobi.fm](https://mike.jacobi.fm), served by GitHub Pages from `master`.
 
-To make a post
-* create a `_posts/<post>.md` file
-* add the appropriate headers that the other posts have 
-* commit/push, wait like 2m to see it live
+This site is maintained with Claude Code. See [CLAUDE.md](CLAUDE.md) for how it's built and hosted, and `.claude/skills/` for the workflows: `new-post`, `update-resume` and `publish`.
 
-### resume
+Local preview:
 
-I used https://www.open-resume.com/resume-builder to create a resume pdf.
+```bash
+export LANG=en_US.UTF-8 PATH=/opt/homebrew/opt/ruby@3.3/bin:$PATH
+bundle install
+bundle exec jekyll serve
+```

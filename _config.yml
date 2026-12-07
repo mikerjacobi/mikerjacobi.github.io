@@ -1,21 +1,46 @@
-theme: jekyll-theme-minimal
 title: Mike Jacobi
-description: >
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GRPRD4R0DC"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+description: Software engineer in Seattle. Notes on things I build.
+url: https://mike.jacobi.fm
+lang: en_US
+timezone: America/Los_Angeles
 
-    gtag('config', 'G-GRPRD4R0DC');
-  </script>
+# No theme: layouts and CSS are all in this repo. Without this, GitHub Pages
+# falls back to its default "primer" theme.
+theme: null
 
-  <br />
-  mikerjacobi@gmail.com
-  <br />
-  Machine Learning Engineer, Charmed AI
-  <br />
-  <a href="/resume.pdf">Resume PDF</a> * 
-  <a href="https://www.linkedin.com/in/mikerjacobi/">LinkedIn</a> 
-logo: /assets/portrait.png
+author:
+  name: Mike Jacobi
+  email: mikerjacobi@gmail.com
+  github: mikerjacobi
+  linkedin: mikerjacobi
+
+google_analytics: G-GRPRD4R0DC
+
+# Keeps the post URLs the site has always had: /2012/10/01/nyan_story.html
+permalink: /:year/:month/:day/:title:output_ext
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - .bundle

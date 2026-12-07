@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Side Channels Werewolves Project
 ---
 Virtual Werewolves is a commandline multiplayer game designed to teach cybersecurity, adapted from the popular party game.

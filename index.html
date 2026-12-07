@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<section class="opener">
+  <p class="lede">I'm a software engineer at <a href="https://allenai.org">Ai2</a>, where I build agent infrastructure for <a href="https://skylight.global">Skylight</a>, with a focus on evals.</p>
+  <p>Before that I worked on machine learning at Charmed, and spent ten years at Linden Lab building payments and backend systems, the last of them leading the backend team. This is where I write about things I build.</p>
+</section>
+
+<section>
+  <h2 class="label">Writing</h2>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+      <div>
+        {% if post.external_url %}
+        <a class="title" href="{{ post.external_url }}">{{ post.title }}</a><span class="ext" aria-label="External link">&#8599;</span>
+        {% else %}
+        <a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        {% endif %}
+        <p>{{ post.description | default: post.excerpt | strip_html | strip | truncatewords: 32 }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

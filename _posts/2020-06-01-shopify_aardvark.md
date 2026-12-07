@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Shopify and Aardvark Hot Sauce
 ---
 

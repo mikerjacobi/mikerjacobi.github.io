@@ -1,0 +1,80 @@
+---
+title: Resume
+permalink: /resume/
+---
+{% assign r = site.data.resume %}
+<article class="resume">
+  <div class="resume-head">
+    <h1>{{ r.name }}</h1>
+    <a class="meta no-print" href="{{ '/resume.pdf' | relative_url }}">Download PDF</a>
+  </div>
+  <p class="resume-contact">
+    <span>{{ r.location }}</span>
+    <span><a href="mailto:{{ r.email }}">{{ r.email }}</a></span>
+    <span><a href="https://{{ r.website }}">{{ r.website }}</a></span>
+    <span><a href="https://{{ r.linkedin }}">{{ r.linkedin }}</a></span>
+    <span><a href="https://{{ r.github }}">{{ r.github }}</a></span>
+  </p>
+
+  <section>
+    <h2 class="label">Summary</h2>
+    <p class="summary">{{ r.summary }}</p>
+  </section>
+
+  <section>
+    <h2 class="label">Experience</h2>
+    {% for job in r.experience %}
+    <div class="role">
+      <div class="role-head">
+        <h3>{{ job.title }}</h3>
+        <span class="meta">{{ job.start }} – {{ job.end }}</span>
+      </div>
+      <p class="org">{% if job.url %}<a href="{{ job.url }}">{{ job.org }}</a>{% else %}{{ job.org }}{% endif %}</p>
+      <ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2 class="label">Education</h2>
+    {% for e in r.education %}
+    <div class="role">
+      <div class="role-head">
+        <h3>{{ e.school }}</h3>
+        <span class="meta">{{ e.years }}</span>
+      </div>
+      <p class="org">{{ e.degree }}</p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2 class="label">Skills</h2>
+    <p class="skills">{{ r.skills | join: ", " }}</p>
+  </section>
+
+  {% if r.talks %}
+  <section>
+    <h2 class="label">Talks</h2>
+    <ul class="talks">
+      {% for t in r.talks %}<li><span><strong>{{ t.title }}</strong>, {{ t.venue }}</span><span class="meta">{{ t.year }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if r.projects %}
+  <section>
+    <h2 class="label">Projects</h2>
+    {% for p in r.projects %}
+    <div class="role">
+      <div class="role-head">
+        <h3>{{ p.name }}</h3>
+        <span class="meta">{{ p.year }}</span>
+      </div>
+      <ul>{% for b in p.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+</article>

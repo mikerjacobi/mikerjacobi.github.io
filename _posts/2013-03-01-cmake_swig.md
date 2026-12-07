@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Using CMake and swig to Connect Python to C
 ---
 This post documents my experience with calling my own C library from a Python web server.
