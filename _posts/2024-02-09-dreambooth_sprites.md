@@ -2,6 +2,8 @@
 title: Fine Tuning Game Sprites with Dreambooth
 description: I used Dreambooth to fine tune Stable Diffusion to make sprites for Blastro.
 ---
+{% include play-blastro.html %}
+
 I used [Dreambooth](https://dreambooth.github.io/) to fine tune a few different image models to generate sprites for my game, [Blastro](/2023/11/28/blastro.html). My goal was to produce about 100 sprites each for enemy ships, asteroids, and projectiles, to be selected at random when the objects are spawned. This post documents my process, and the code described below can be found [here](https://github.com/mikerjacobi/dreambooth). First the fun stuff, here are some of the final outputs.
 
 ![A grid of generated pixel-art enemy ships](/assets/dreambooth_sprites/1.jpg)
